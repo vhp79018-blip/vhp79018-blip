@@ -1,3 +1,15 @@
+<div align="center">
+
+![Anime Banner](WhatsApp%20Image%202026-12-24%20at%209.11.33%20AM.jpeg)
+
+# 🖤 VAIBHAV | THE SHADOW DEVELOPER
+
+### ⚔️ DREAM • CODE • CONQUER
+
+</div>
+
+---
+
 🌸 こんにちは！ I'm Vaibhav
 
 <div align="center">✨ Welcome to my little coding universe ✨
