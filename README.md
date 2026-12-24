@@ -1,43 +1,57 @@
-Hi, I'm Vaibhav 👋
+🌸 こんにちは！ I'm Vaibhav
 
-B.Sc. Computer Science Student | Aspiring Software Developer
+<div align="center">✨ Welcome to my little coding universe ✨
 
-I'm a Computer Science student interested in software development, Python programming, and Artificial Intelligence.
+"B.Sc. Computer Science Student" | "Aspiring Software Developer"
 
-I'm currently learning programming and building projects to improve my practical development skills.
+「夢をコードに変える」 — Turning dreams into code.
 
-🚀 Currently Learning
+</div>---
 
-- Python
-- Data Structures and Algorithms
-- Artificial Intelligence
-- API Integration
-- Git and GitHub
+🎐 About Me
 
-🛠️ Technologies
+- 🎓 Computer Science Student
+- 💻 Aspiring Software Developer
+- 🐍 Learning Python
+- 🤖 Exploring Artificial Intelligence
+- 🌱 Growing one line of code at a time
+- 🎧 Anime lover & technology enthusiast
 
-- Python
-- Streamlit
-- Git & GitHub
-- Gemini API
-- ElevenLabs API
+⚡ My Learning Journey
 
-📌 Featured Projects
+- 🐍 Python Programming
+- 🧠 Data Structures & Algorithms
+- 🤖 Artificial Intelligence
+- 🔗 API Integration
+- 🐙 Git & GitHub
 
-- AI Voice Virtual Assistant – Coming Soon
+🛠️ Tech World
 
-🎯 Goals
+"Python" "Streamlit" "Git" "GitHub" "Gemini API" "ElevenLabs API"
 
-- Build real-world projects.
-- Improve problem-solving skills.
-- Learn software development.
-- Prepare for technical placements.
+🚀 Featured Project
 
-📫 Connect With Me
+🎙️ AI Voice Virtual Assistant
 
-- GitHub: [Your GitHub Profile]
-- LinkedIn: [Your LinkedIn URL]
+An upcoming project combining AI and voice technology.
+
+Status: 🚧 Coming Soon
+
+🎯 My Dreams
+
+- 🌸 Create amazing real-world projects.
+- ⚔️ Improve my coding skills.
+- 🚀 Explore the world of AI.
+- 💻 Become a skilled Software Developer.
 
 ---
 
-Learning, building, and improving every day.
+<div align="center">🌙 「諦めない限り、可能性は無限大」
+
+As long as you don't give up, possibilities are endless.
+
+CODE • CREATE • DREAM • REPEAT
+
+⭐ Thanks for visiting my profile!
+
+</div>
