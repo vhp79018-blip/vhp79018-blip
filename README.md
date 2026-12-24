@@ -1,16 +1,43 @@
-## Hi there 👋
+Hi, I'm Vaibhav 👋
 
-<!--
-**vhp79018-blip/vhp79018-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Sc. Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in software development, Python programming, and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently learning programming and building projects to improve my practical development skills.
+
+🚀 Currently Learning
+
+- Python
+- Data Structures and Algorithms
+- Artificial Intelligence
+- API Integration
+- Git and GitHub
+
+🛠️ Technologies
+
+- Python
+- Streamlit
+- Git & GitHub
+- Gemini API
+- ElevenLabs API
+
+📌 Featured Projects
+
+- AI Voice Virtual Assistant – Coming Soon
+
+🎯 Goals
+
+- Build real-world projects.
+- Improve problem-solving skills.
+- Learn software development.
+- Prepare for technical placements.
+
+📫 Connect With Me
+
+- GitHub: [Your GitHub Profile]
+- LinkedIn: [Your LinkedIn URL]
+
+---
+
+Learning, building, and improving every day.
